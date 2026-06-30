@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>𝕾𝖍𝖊𝕽𝖔 𝘼𝙄</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <div class="logo">
+      <h2>💫𝕾𝖍𝖊𝕽𝖔 𝘼𝙄 </h2>
+    </div>
+
+    <button class="new-chat" id="new-chat-btn">
+   + New Chat
+</button>
+
+    <div class="search-box">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <input type="text" placeholder="Search chats...">
+    </div>
+
+   <div id="chat-history"></div> 
+  </div>
+
+  <!-- Main -->
+  <div class="main">
+
+    <div id="chat-box">
+
+      <div class="welcome">
+        <div class="icon">💫</div>
+
+        <h1>How can I help you today?</h1>
+
+        <p>
+          Start a conversation in English, Marathi, or Hindi —
+          I'll respond in your language.
+        </p>
+      </div>
+
+    </div>
+
+    <div class="input-area">
+
+      
+      <label for="image-upload" class="upload-btn">
+    <i class="fa-solid fa-paperclip"></i>
+</label>
+
+<input
+    type="file"
+    id="image-upload"
+    accept="image/*"
+    hidden
+    
+>
+    <input 
+     type="text"
+      id="user-input"
+      placeholder="Type your message...">
+<button id="mic-btn">
+    <i class="fa-solid fa-microphone"></i>
+</button>
+      <button id="send-btn">
+        <i class="fa-solid fa-paper-plane"></i>
+      </button>
+
+    </div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
